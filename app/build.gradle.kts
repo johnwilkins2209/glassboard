@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "dev.mitnic.lumaglass"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "dev.mitnic.lumaglass"
