@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "dev.mitnic.lumaglass"
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "dev.mitnic.lumaglass"
@@ -40,8 +40,8 @@ dependencies {
     implementation("androidx.savedstate:savedstate:1.3.3")
 
     // Haze 2: adaptive blur + refraction-driven glass with platform fallbacks.
-    implementation("dev.chrisbanes.haze:haze:2.0.0-rc01")
-    implementation("dev.chrisbanes.haze:haze-glass:2.0.0-rc01")
+    implementation("dev.chrisbanes.haze:haze:2.0.0-alpha04")
+    implementation("dev.chrisbanes.haze:haze-glass:2.0.0-alpha04")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
     testImplementation("junit:junit:4.13.2")
